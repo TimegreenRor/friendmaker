@@ -26,10 +26,7 @@ Notes:
 
 ## Author notes
 
-- Original source author: Xiaohongshu creator `惜羽拓麻镇`
 - The repository currently uses the `GPL-3.0-or-later` license
-- If you publicly repost, mirror, or redistribute this project, it is recommended that you credit `惜羽拓麻镇`
-- If you publicly repost, mirror, or redistribute this project, it is also recommended that you include the original publication link
 
 ## 1. Current objective
 

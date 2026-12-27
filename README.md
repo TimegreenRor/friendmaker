@@ -187,8 +187,6 @@ pio run -e esp32dev_wireless_switch_lite -t upload
 
 `firmware/esp32` 中的 Switch 蓝牙兼容实现，引入并改写自 [UARTSwitchCon](https://github.com/nullstalgia/UARTSwitchCon) 的思路与代码路径，因此仓库采用 GPL 以保持许可证一致。
 
-- 来源作者：小红书作者 `惜羽拓麻镇`
-- 如公开转发、转载或二次分享，建议注明作者名称 `惜羽拓麻镇`
 - 建议同时附上原始发布地址
 
 ---
@@ -348,8 +346,6 @@ This repository is licensed under **GPL-3.0-or-later**. See [LICENSE](LICENSE) f
 
 The Switch Bluetooth compatibility path under `firmware/esp32` borrows from and adapts ideas and code paths from [UARTSwitchCon](https://github.com/nullstalgia/UARTSwitchCon), so the repository follows GPL for license compatibility.
 
-- Original source author: Xiaohongshu creator `惜羽拓麻镇`
-- If you publicly repost or mirror this project, it is recommended that you credit `惜羽拓麻镇`
 - It is also recommended that you include the original publication link
 
 ## Star History
