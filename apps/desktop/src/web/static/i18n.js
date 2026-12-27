@@ -352,7 +352,7 @@ const TRANSLATIONS_EN = {
   "设备返回日志": "Device Response Log",
   "设备原始返回内容。": "Raw device responses.",
   "等待开始调试...": "Waiting to start tuning...",
-  "GPL-3.0-or-later": "GPL-3.0-or-later",
+  "GPL-3.0-or-later · 26年课设Timegreen": "GPL-3.0-or-later · 26年课设Timegreen",
   "等待连接手柄": "Waiting for controller connection",
   "未知": "Unknown",
   "进行中": "In progress",
